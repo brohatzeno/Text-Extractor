@@ -1,0 +1,15 @@
+# Core requirements
+opencv-python>=4.5.0
+numpy>=1.19.0
+Pillow>=8.0.0
+scipy>=1.5.0
+scikit-image>=0.18.0
+
+# OCR (optional)
+pytesseract>=0.3.8
+
+# PDF processing (for importing PDFs)
+PyMuPDF>=1.19.0
+
+# For creating PDFs from text
+reportlab>=3.6.0
